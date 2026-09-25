@@ -9,7 +9,7 @@ def display_banner():
     print(r"""
 
                                                        
-                              wb.kajsydv
+                              Wb_Kajsydv
     """)
 
 def generate_random_string(length=100):
